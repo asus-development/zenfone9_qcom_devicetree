@@ -1,4 +1,5 @@
-KBUILD_DTC_INCLUDE += $(srctree)/../sm8450/techpack/camera
+DTC_INCLUDE += $(srctree)/../sm8450-modules/qcom/opensource/camera-kernel
+KBUILD_DTC_INCLUDE += $(srctree)/../sm8450-modules/qcom/opensource/camera-kernel
 include $(srctree)/$(src)/config/AI2202.mk
 
 always-y	:= $(dtbo-y) $(dtb-y)

@@ -1,4 +1,5 @@
-KBUILD_DTC_INCLUDE += $(srctree)/../sm8450/techpack/audio/include
+DTC_INCLUDE += $(srctree)/../sm8450-modules/qcom/opensource/audio-kernel/include
+KBUILD_DTC_INCLUDE += $(srctree)/../sm8450-modules/qcom/opensource/audio-kernel/include
 
 # ASUS_BSP : add for asus audio dtbo +++
 ifneq (,$(filter AI2201,$(ASUS_BUILD_PROJECT)))
